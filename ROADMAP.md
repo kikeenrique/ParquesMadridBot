@@ -29,7 +29,7 @@ What has been done and what is still open. Pending items are in recommended orde
 - Static site on GitHub Pages with the custom domain and HTTPS; **no JavaScript**, no cookies.
 - **Status map** under the title, in place of the banner: Madrid's districts from the city's open data, and one dot
   per park in its alert colour that links to its card (5 KB, against the banner's 163 KB). The banner now opens
-  the footer.
+  the footer, redrawn in December 2026 so that its nine scenes are the nine parks (250 KB).
 - **Ahora**: last-change note, summary chips, and one card per park, two per row (one on phones), with the park's
   picture, status, name and dated hours (e.g. "Dom 18, 18:00 – lun 19, 09:00").
 - A picture for each of the nine parks: sharp 450 px cuts of one AI-generated illustration per park
@@ -92,6 +92,4 @@ icon; nothing to do in code until one exists.
 
 ### Optional ideas
 
-- **Footer banner**: the illustration (`website/parques.webp`) has several scenes that match no park; a new one
-  could show the nine.
 - **Theme switch** inside the page (it follows the device today); remembering the choice needs JavaScript.
