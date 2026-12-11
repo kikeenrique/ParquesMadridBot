@@ -458,7 +458,7 @@ enum WebsiteGenerator {
         </div>
         </main>
         \(panels.joined(separator: "\n"))
-        <footer><img class="banner" src="\(root)parques.webp" alt="" width="1536" height="810">
+        <footer><img class="banner" src="\(root)parques.webp" alt="" width="1536" height="810" loading="lazy">
         \(actions)
         <p>Datos: <a href="https://www.madrid.es/">Ayuntamiento de Madrid</a>. \
         Código: <a href="https://github.com/kikeenrique/ParquesMadridBot">ParquesMadridBot</a>.</p>

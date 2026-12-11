@@ -227,13 +227,14 @@ struct WebsiteGeneratorTests {
         #expect(html.contains(#"<span class="name" id="c-retiro" title="Jardines del Buen Retiro">"#))
     }
 
-    @Test("The banner opens every page's footer, before the buttons")
+    @Test("The banner opens every page's footer, before the buttons, and loads only when scrolled near")
     func bannerInTheFooter() throws {
         let site = try GeneratedSite()
         for path in ["index.html", "historico/2026-2.html"] {
             let page = try site.page(path)
             #expect(page.components(separatedBy: "class=\"banner\"").count - 1 == 1)
             #expect(page.contains("<footer><img class=\"banner\""))
+            #expect(page.contains(#"width="1536" height="810" loading="lazy">"#))
         }
         #expect(try site.page("historico/2026-2.html").contains(#"<footer><img class="banner" src="../parques.webp""#))
     }
