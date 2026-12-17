@@ -1,11 +1,11 @@
 {
   "Jardines del Buen Retiro" : {
-    "code" : 3,
+    "code" : 1,
     "fecha" : "17\/12\/2026",
     "horario" : "12:00 a 15:00"
   },
   "Jardín del Capricho de la Alameda de Osuna" : {
-    "code" : 3,
+    "code" : 1,
     "fecha" : "17\/12\/2026",
     "horario" : "12:00 a 15:00"
   },
@@ -22,22 +22,22 @@
     "fecha" : "16\/12\/2026"
   },
   "Parque Quinta Fuente del Berro" : {
-    "code" : 3,
+    "code" : 1,
     "fecha" : "17\/12\/2026",
     "horario" : "12:00 a 15:00"
   },
   "Parque Quinta de Torre Arias" : {
-    "code" : 3,
+    "code" : 1,
     "fecha" : "17\/12\/2026",
     "horario" : "12:00 a 15:00"
   },
   "Parque Quinta de los Molinos" : {
-    "code" : 3,
+    "code" : 1,
     "fecha" : "17\/12\/2026",
     "horario" : "12:00 a 15:00"
   },
   "Rosaleda del Parque del Oeste" : {
-    "code" : 3,
+    "code" : 1,
     "fecha" : "17\/12\/2026",
     "horario" : "12:00 a 15:00"
   }
