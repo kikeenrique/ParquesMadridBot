@@ -1,47 +1,47 @@
 {
   "Jardines del Buen Retiro" : {
-    "code" : 3,
-    "fecha" : "22\/12\/2026",
+    "code" : 1,
+    "fecha" : "23\/12\/2026",
     "horario" : "De 12:00 H a 15:00 H"
   },
   "Jardín del Capricho de la Alameda de Osuna" : {
-    "code" : 3,
-    "fecha" : "22\/12\/2026",
+    "code" : 1,
+    "fecha" : "23\/12\/2026",
     "horario" : "De 12:00 H a 15:00 H"
   },
   "Parque Juan Carlos I" : {
     "code" : 1,
-    "fecha" : "22\/12\/2026",
+    "fecha" : "23\/12\/2026",
     "horario" : "De 12:00H a 18:00H"
   },
   "Parque Juan Pablo II" : {
     "code" : 1,
-    "fecha" : "22\/12\/2026",
+    "fecha" : "23\/12\/2026",
     "horario" : "De 12:00H a 18:00H"
   },
   "Parque Lineal del Manzanares" : {
     "code" : 1,
-    "fecha" : "22\/12\/2026",
+    "fecha" : "23\/12\/2026",
     "horario" : "De 12:00H a 18:00H"
   },
   "Parque Quinta Fuente del Berro" : {
-    "code" : 3,
-    "fecha" : "22\/12\/2026",
+    "code" : 1,
+    "fecha" : "23\/12\/2026",
     "horario" : "De 12:00 H a 15:00 H"
   },
   "Parque Quinta de Torre Arias" : {
-    "code" : 3,
-    "fecha" : "22\/12\/2026",
+    "code" : 1,
+    "fecha" : "23\/12\/2026",
     "horario" : "De 12:00 H a 15:00 H"
   },
   "Parque Quinta de los Molinos" : {
-    "code" : 3,
-    "fecha" : "22\/12\/2026",
+    "code" : 1,
+    "fecha" : "23\/12\/2026",
     "horario" : "De 12:00 H a 15:00 H"
   },
   "Rosaleda del Parque del Oeste" : {
-    "code" : 3,
-    "fecha" : "22\/12\/2026",
+    "code" : 1,
+    "fecha" : "23\/12\/2026",
     "horario" : "De 12:00 H a 15:00 H"
   }
 }
