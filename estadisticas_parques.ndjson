@@ -2000,3 +2000,9 @@
 {"detected_at":"2026-12-24T11:13:41Z","from_code":1,"from_horario":"De 12:00H a 18:00H","from_open":true,"parque":"Parque Juan Pablo II","to_code":1,"to_open":true}
 {"detected_at":"2026-12-24T11:13:41Z","from_code":1,"from_horario":"De 12:00 H a 15:00 H","from_open":true,"parque":"Rosaleda del Parque del Oeste","to_code":1,"to_open":true}
 {"detected_at":"2026-12-24T11:13:41Z","from_code":1,"from_horario":"De 12:00H a 18:00H","from_open":true,"parque":"Parque Lineal del Manzanares","to_code":1,"to_open":true}
+{"detected_at":"2026-12-29T03:30:17Z","from_code":1,"from_open":true,"parque":"Parque Quinta de Torre Arias","to_code":4,"to_horario":"De 18:00 a 24:00","to_open":true}
+{"detected_at":"2026-12-29T03:30:17Z","from_code":1,"from_open":true,"parque":"Parque Quinta de los Molinos","to_code":4,"to_horario":"De 18:00 a 24:00","to_open":true}
+{"detected_at":"2026-12-29T03:30:17Z","from_code":1,"from_open":true,"parque":"Jardín del Capricho de la Alameda de Osuna","to_code":4,"to_horario":"De 18:00 a 24:00","to_open":true}
+{"detected_at":"2026-12-29T03:30:17Z","from_code":1,"from_open":true,"parque":"Parque Quinta Fuente del Berro","to_code":4,"to_horario":"De 18:00 a 24:00","to_open":true}
+{"detected_at":"2026-12-29T03:30:17Z","from_code":1,"from_open":true,"parque":"Rosaleda del Parque del Oeste","to_code":4,"to_horario":"De 18:00 a 24:00","to_open":true}
+{"detected_at":"2026-12-29T03:30:17Z","from_code":1,"from_open":true,"parque":"Jardines del Buen Retiro","to_code":4,"to_horario":"De 18:00 a 24:00","to_open":true}
